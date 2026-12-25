@@ -52,7 +52,6 @@ public:
 ```
 ❌ Merged PR #2 in YRRPs/proprietary_vendor_oneplus_xueying
 💪 Opened PR #2 in YRRPs/proprietary_vendor_oneplus_xueying
-🗣 Commented on #191 in rabbitmq/rabbitmq-amqp-dotnet-client
 ```
 ## 🌟 Cool Repos
 ```
