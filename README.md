@@ -59,5 +59,5 @@ public:
 ⭐️ 177  📦 Yimura/GTAV-Classes
 ⭐️ 50   📦 Yimura/Scraper
 ⭐️ 36   📦 Yimura/Injector
-⭐️ 22   📦 Yimura/FridaMgr
+⭐️ 21   📦 Yimura/FridaMgr
 ```
