@@ -55,9 +55,9 @@ public:
 ```
 ## 🌟 Cool Repos
 ```
-⭐️ 1551 📦 YimMenu/YimMenu
+⭐️ 1550 📦 YimMenu/YimMenu
 ⭐️ 177  📦 Yimura/GTAV-Classes
-⭐️ 50   📦 Yimura/Scraper
+⭐️ 51   📦 Yimura/Scraper
 ⭐️ 36   📦 Yimura/Injector
 ⭐️ 21   📦 Yimura/FridaMgr
 ```
